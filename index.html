@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZioPDF — Every PDF Tool You Need, 100% Offline in Your Browser</title>
+<meta name="description" content="Every PDF tool you need — merge, split, compress, convert, edit and sign — 100% offline in your browser.">
+<meta name="keywords" content="merge PDF, split PDF, compress PDF, PDF to Word, sign PDF, PDF tools offline, free PDF editor">
+<link rel="canonical" href="https://ziopdf.zstech.space/">
+<meta name="theme-color" content="#1e3a8a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZioPDF">
+<meta property="og:title" content="ZioPDF — Every PDF Tool You Need, 100% Offline in Your Browser">
+<meta property="og:description" content="Every PDF tool you need — merge, split, compress, convert, edit and sign — 100% offline in your browser.">
+<meta property="og:url" content="https://ziopdf.zstech.space/">
+<meta property="og:image" content="https://ziopdf.zstech.space/assets/ziopdf-marquee-tile-1400x560.png">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="560">
+<meta property="og:image:alt" content="ZioPDF — 27 PDF tools in one Chrome extension popup, 100% offline.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZioPDF — Every PDF Tool You Need, 100% Offline in Your Browser">
+<meta name="twitter:description" content="Every PDF tool you need — merge, split, compress, convert, edit and sign — 100% offline in your browser.">
+<meta name="twitter:image" content="https://ziopdf.zstech.space/assets/ziopdf-marquee-tile-1400x560.png">
+
+<link rel="icon" type="image/png" href="assets/icon128.png">
+<link rel="apple-touch-icon" href="assets/icon128.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-upload-off" viewBox="0 0 24 24"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 20h16"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-clock-off" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/icon128.png" width="32" height="32" alt="">
+      <span>ZioPDF</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#tools">Tools</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-header" href="#install">Add to Chrome — Free</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Chrome extension · Manifest V3 · v1.0</p>
+        <h1 id="hero-title">Every PDF tool you need — merge, split, compress, convert, edit and sign — <span class="hl">100% offline</span> in your browser.</h1>
+        <p class="hero-sub">27 tools. One popup. Zero uploads.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#install">Add to Chrome — Free</a>
+          <a class="btn btn-secondary" href="#how-it-works">See how it works</a>
+        </div>
+        <p class="hero-meta">Free <span aria-hidden="true">•</span> No account <span aria-hidden="true">•</span> No daily limit <span aria-hidden="true">•</span> Works offline</p>
+      </div>
+      <figure class="hero-shot">
+        <img src="assets/ziopdf-screenshot-1-1280x800.png" width="1280" height="800" loading="eager" decoding="async" alt="ZioPDF popup home screen with a search box, drop zone and PDF tool cards.">
+        <figcaption>
+          <span>The whole app is the popup.</span>
+          <span class="chip">v1.0</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="What you get">
+    <div class="container trust-list">
+      <span class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> 100% offline</span>
+      <span class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-upload-off"/></svg> No upload</span>
+      <span class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> No account</span>
+      <span class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-clock-off"/></svg> No daily limit</span>
+      <span class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg> 27 tools free</span>
+    </div>
+  </section>
+
+  <section class="section tools-section" id="tools" aria-labelledby="tools-title">
+    <div class="container">
+      <div class="tools-intro">
+        <div class="section-head">
+          <p class="kicker">Tools</p>
+          <h2 id="tools-title">27 tools. One popup.</h2>
+          <p class="section-sub">The popup is the whole app: 780 × 600, scrollable, with search, drop zone and every tool. No dashboard, no separate page, no “Open ZioPDF” button.</p>
+        </div>
+        <figure class="tools-peek">
+          <img src="assets/ziopdf-screenshot-2-1280x800.png" width="1280" height="800" loading="lazy" decoding="async" alt="ZioPDF popup scrolled to the bottom of the home screen, showing more tool cards.">
+          <figcaption>The popup, scrolled. That is the whole app.</figcaption>
+        </figure>
+      </div>
+
+      <div class="tool-search-row">
+        <div class="tool-search">
+          <svg class="search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <label class="visually-hidden" for="tool-search">Search tools</label>
+          <input id="tool-search" type="search" placeholder="Search tools — try join, smaller, sign, word…" autocomplete="off" spellcheck="false">
+        </div>
+        <p class="tools-count" id="tools-count" aria-live="polite">27 tools</p>
+      </div>
+
+      <div class="tools-grid" id="tools-grid">
+
+        <article class="tool-group group-fix" data-group="fix pages">
+          <header class="group-head">
+            <span class="group-dot" aria-hidden="true"></span>
+            <h3>FIX PAGES</h3>
+            <span class="group-count">6 tools</span>
+          </header>
+          <ul class="tool-list">
+            <li class="tool-item">
+              <span class="tool-name">Join PDFs Together</span>
+              <span class="tool-desc">Combine several PDFs into one file, in the order you pick.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Split a PDF</span>
+              <span class="tool-desc">Split into single pages or page ranges.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Keep or Remove Pages</span>
+              <span class="tool-desc">Keep the pages you want, or remove the rest.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Move Pages Around</span>
+              <span class="tool-desc">Reorder pages into the right order.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Copy Pages</span>
+              <span class="tool-desc">Duplicate pages or copy them into another PDF.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Look at a PDF</span>
+              <span class="tool-desc">Open and read a PDF in the popup.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tool-group group-smaller" data-group="make smaller">
+          <header class="group-head">
+            <span class="group-dot" aria-hidden="true"></span>
+            <h3>MAKE SMALLER</h3>
+            <span class="group-count">1 tool</span>
+          </header>
+          <ul class="tool-list">
+            <li class="tool-item">
+              <span class="tool-name">Make File Smaller</span>
+              <span class="tool-desc">Shrink a PDF with Light, Balanced or Strong compression.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tool-group group-change" data-group="change into">
+          <header class="group-head">
+            <span class="group-dot" aria-hidden="true"></span>
+            <h3>CHANGE INTO</h3>
+            <span class="group-count">9 tools</span>
+          </header>
+          <ul class="tool-list">
+            <li class="tool-item">
+              <span class="tool-name">Pictures Into a PDF</span>
+              <span class="tool-desc">Turn JPG, PNG and other images into one PDF.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">PDF Into Pictures</span>
+              <span class="tool-desc">Export each page as an image.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">PDF Into Plain Words</span>
+              <span class="tool-desc">Pull the text out into a plain .txt file.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">PDF Into a Word File (Basic)</span>
+              <span class="tool-desc">Text stays in reading order; complex layout is simplified.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">PDF Into a Spreadsheet (Basic)</span>
+              <span class="tool-desc">Turn text into rows and columns. Simple tables work best.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">PDF Into Slides (Basic)</span>
+              <span class="tool-desc">One page per slide, with simplified layout.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Word File Into a PDF (Basic)</span>
+              <span class="tool-desc">Convert a Word document into a PDF, locally.</span>
+            </li>
+            <li class="tool-item" data-keywords="ocr scan text">
+              <span class="tool-name">Read a Scanned Page (Basic)</span>
+              <span class="tool-desc">English print OCR. Slow on long files; .txt output only.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Type Words Into a PDF</span>
+              <span class="tool-desc">Add a text box and type on the page.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tool-group group-write" data-group="write on it">
+          <header class="group-head">
+            <span class="group-dot" aria-hidden="true"></span>
+            <h3>WRITE ON IT</h3>
+            <span class="group-count">6 tools</span>
+          </header>
+          <ul class="tool-list">
+            <li class="tool-item">
+              <span class="tool-name">Add Words to a Page</span>
+              <span class="tool-desc">Place text anywhere on the page.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Highlight &amp; Draw</span>
+              <span class="tool-desc">Highlight, underline or draw freehand.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Add a Picture or Stamp</span>
+              <span class="tool-desc">Drop an image or stamp onto the page.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Add Words Behind Pages</span>
+              <span class="tool-desc">Put text behind the page content.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Add Page Numbers, Header &amp; Footer</span>
+              <span class="tool-desc">Number pages and add a header or footer to every page.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Cut the Edges Off Pages</span>
+              <span class="tool-desc">Trim margins by setting the crop box.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tool-group group-sign" data-group="fill sign">
+          <header class="group-head">
+            <span class="group-dot" aria-hidden="true"></span>
+            <h3>FILL &amp; SIGN</h3>
+            <span class="group-count">2 tools</span>
+          </header>
+          <ul class="tool-list">
+            <li class="tool-item">
+              <span class="tool-name">Fill In a Form</span>
+              <span class="tool-desc">Type into form fields and checkboxes.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Sign a PDF</span>
+              <span class="tool-desc">Draw, type or upload your signature, then place it.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tool-group group-lock" data-group="lock it">
+          <header class="group-head">
+            <span class="group-dot" aria-hidden="true"></span>
+            <h3>LOCK IT</h3>
+            <span class="group-count">3 tools</span>
+          </header>
+          <ul class="tool-list">
+            <li class="tool-item">
+              <span class="tool-name">Lock With a Password</span>
+              <span class="tool-desc">Real R4 AES-128 encryption, done locally.</span>
+            </li>
+            <li class="tool-item">
+              <span class="tool-name">Open a Locked PDF (Basic)</span>
+              <span class="tool-desc">Only with a password you already know. No cracking, ever.</span>
+            </li>
+            <li class="tool-item" data-keywords="redact black box">
+              <span class="tool-name">Hide Private Words (Basic)</span>
+              <span class="tool-desc">Black boxes are burned in, so the words are truly gone.</span>
+            </li>
+          </ul>
+        </article>
+
+      </div>
+
+      <p class="tools-empty" id="tools-empty" hidden>No tools match that search. Try “join”, “sign” or “word”.</p>
+    </div>
+  </section>
+
+  <section class="section how" id="how-it-works" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">Three steps. Every tool.</h2>
+        <p class="section-sub">The same three steps for all 27 tools. A first job should take under 30 seconds.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>Add file</h3>
+          <p>Drop a PDF or pick one from your device.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>Check pages</h3>
+          <p>Preview, reorder or select pages before you run the tool.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>Download</h3>
+          <p>Save the result. Nothing was uploaded along the way.</p>
+        </li>
+      </ol>
+
+      <div class="done-panel">
+        <span class="done-check" aria-hidden="true"><svg class="icon icon-lg"><use href="#i-check"/></svg></span>
+        <div>
+          <p class="done-title">Done!</p>
+          <p class="done-sub">Your new file is ready. It never left your device.</p>
+        </div>
+      </div>
+
+      <ul class="proof-strip" aria-label="Verified v1.0 test results">
+        <li><strong>42/42</strong><span>tests pass</span></li>
+        <li><strong>203 ms</strong><span>to merge 20 pages</span></li>
+        <li><strong>1,084,520 → 16,750</strong><span>bytes: photo PDF compressed</span></li>
+      </ul>
+
+      <div class="shots">
+        <figure class="shot-card">
+          <img src="assets/ziopdf-screenshot-3-1280x800.png" width="1280" height="800" loading="lazy" decoding="async" alt="ZioPDF Join PDFs Together tool screen with a file drop area and page list.">
+          <figcaption>Merge: Join PDFs Together</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="assets/ziopdf-screenshot-4-1280x800.png" width="1280" height="800" loading="lazy" decoding="async" alt="ZioPDF Lock With a Password tool screen with password fields.">
+          <figcaption>Lock: Lock With a Password</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="assets/ziopdf-screenshot-5-1280x800.png" width="1280" height="800" loading="lazy" decoding="async" alt="ZioPDF Make File Smaller tool screen with Light, Balanced and Strong options.">
+          <figcaption>Compress: Make File Smaller</figcaption>
+        </figure>
+      </div>
+      <p class="shot-note">Faithful mockups drawn from the real popup code, not live Chrome captures.</p>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+    <div class="container privacy-inner">
+      <div class="privacy-copy">
+        <p class="kicker kicker-light">Privacy</p>
+        <h2 id="privacy-title">Your files never leave this device.</h2>
+        <p class="privacy-lead">No server. No upload. No account. No analytics. Files live in memory only and are discarded when you are done.</p>
+        <p class="privacy-note">The extension asks for one permission: <code>storage</code>. No <code>&lt;all_urls&gt;</code>, no <code>tabs</code>, no host permissions.</p>
+      </div>
+      <ul class="privacy-list">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> 100% offline processing</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-upload-off"/></svg> No upload, ever</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> No account or email</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg> No analytics or tracking</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> In memory only, then discarded</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Compare</p>
+        <h2 id="compare-title">Why not just use a cloud PDF site?</h2>
+        <p class="section-sub">They upload your files, cap free use by the day, and charge £60–£239/year. ZioPDF does it locally, free, with no caps.</p>
+      </div>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table, scroll sideways on small screens">
+        <table>
+          <caption class="visually-hidden">ZioPDF compared with Adobe Acrobat, Smallpdf and iLovePDF</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="visually-hidden">Feature</span></th>
+              <th scope="col" class="zio-col">ZioPDF</th>
+              <th scope="col">Adobe Acrobat</th>
+              <th scope="col">Smallpdf</th>
+              <th scope="col">iLovePDF</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Price</th>
+              <td class="zio-col"><strong>Free</strong></td>
+              <td>Pro £29.96/month<br>or £238.75/year</td>
+              <td>Pro £9/month<br>or £81/year</td>
+              <td>Premium £9/month<br>or £60/year</td>
+            </tr>
+            <tr>
+              <th scope="row">Uploads files</th>
+              <td class="zio-col"><strong>No</strong></td>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Daily limit</th>
+              <td class="zio-col"><strong>No</strong></td>
+              <td>Free tier is view/basic only</td>
+              <td>Free tier: daily download limit</td>
+              <td>Free tier: limited tools</td>
+            </tr>
+            <tr>
+              <th scope="row">Account needed</th>
+              <td class="zio-col"><strong>No</strong></td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">Works offline</th>
+              <td class="zio-col"><strong>Yes</strong></td>
+              <td>No</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Chrome Web Store data checked 6 December 2026 (UK, GBP). Prices are the listed Pro/Premium plans. A dash means the fact was not verified. ZioPDF v1.0 is free with no paid tier.</p>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">Straight answers.</h2>
+        <p class="section-sub">Including the limits.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Is it really free?</summary>
+          <p>Yes. All 27 v1.0 tools are unlocked and free. There is no premium tier, no subscription and no payment code in the extension. Free stays free.</p>
+        </details>
+        <details>
+          <summary>Are my files uploaded?</summary>
+          <p>No. All processing happens locally in your browser. Your files never leave your device.</p>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <p>Yes. Turn off Wi-Fi and it still works. There is no server to call.</p>
+        </details>
+        <details>
+          <summary>Is Word/Excel conversion perfect?</summary>
+          <p>No. PDF Into a Word File, Spreadsheet and Slides are Basic tools: all text is kept in reading order, but complex layout is simplified. Check the output before you rely on it.</p>
+        </details>
+        <details>
+          <summary>Can OCR read handwriting?</summary>
+          <p>No. Read a Scanned Page (Basic) is for clear English print only. It can be slow on long files, and it gives you a .txt file. OCR to Word is not in v1.0.</p>
+        </details>
+        <details>
+          <summary>What happens to an edited or redacted page?</summary>
+          <p>It becomes a picture. That is how the change is burned in.</p>
+        </details>
+        <details>
+          <summary>Is there a file-size limit?</summary>
+          <p>You get a warning above 50 MB and a hard stop above 100 MB. That is browser memory, not a paywall.</p>
+        </details>
+        <details>
+          <summary>Can it unlock a PDF without the password?</summary>
+          <p>No. Never. Open a Locked PDF (Basic) only works with a password you already know. A locked file opens in PDF.js with the right password and refuses a wrong or missing one.</p>
+        </details>
+        <details>
+          <summary>What is not in v1.0?</summary>
+          <p>OCR to Word.</p>
+        </details>
+        <details>
+          <summary>What is next?</summary>
+          <p>13 more tools coming in v1.1.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="install" aria-labelledby="install-title">
+    <div class="container">
+      <div class="final-card">
+        <div class="final-copy">
+          <p class="kicker">Get ZioPDF</p>
+          <h2 id="install-title">27 tools. One popup. Zero uploads.</h2>
+          <p>Free, no account, no daily limit. Works offline.</p>
+          <!-- STORE_URL: when the Chrome Web Store listing is published, replace #install links with the Store URL. -->
+          <a class="btn btn-primary" href="#install">Add to Chrome — Free</a>
+        </div>
+        <div class="install-steps">
+          <h3>Install while the Store listing is in progress</h3>
+          <ol>
+            <li>Open <code>chrome://extensions</code></li>
+            <li>Turn on <strong>Developer mode</strong></li>
+            <li>Click <strong>Load unpacked</strong> and select the ZioPDF folder</li>
+          </ol>
+          <p class="fine">The Chrome Web Store listing is in progress as of 8 December 2026. This page will link to it once it is published.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="index.html">
+        <img src="assets/icon128.png" width="28" height="28" alt="">
+        <span>ZioPDF</span>
+      </a>
+      <p>Made by ZS Tech</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="mailto:hello@zstech.space">Support</a>
+      <a href="#install" title="The Chrome Web Store listing is in progress. See install steps.">Chrome Web Store</a>
+    </nav>
+    <p class="copyright">© 2026 ZS Tech</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
