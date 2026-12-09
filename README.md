@@ -31,6 +31,49 @@ python -m http.server 8080
 
 Then open `http://localhost:8080`.
 
+## Try online tab
+
+`try-online.html` runs six tools entirely in the browser. It reuses the extension's own tool code
+(`assets/try-online/js/`) and vendored libraries (`assets/vendor/`): pdf-lib, PDF.js + worker,
+JSZip and docx. No server, no upload, no analytics.
+
+Live on the web tab:
+
+1. Join PDFs Together
+2. Split a PDF
+3. Make File Smaller
+4. PDF Into a Word File (Basic)
+5. PDF Into Pictures
+6. Sign a PDF
+
+Extension-only for now (21), listed on the page and marked "In the Chrome extension":
+
+- Keep or Remove Pages
+- Move Pages Around
+- Copy Pages
+- Look at a PDF
+- Pictures Into a PDF
+- PDF Into Plain Words
+- PDF Into a Spreadsheet (Basic)
+- PDF Into Slides (Basic)
+- Word File Into a PDF (Basic)
+- Read a Scanned Page (Basic)
+- Type Words Into a PDF
+- Add Words to a Page
+- Highlight & Draw
+- Add a Picture or Stamp
+- Add Words Behind Pages
+- Add Page Numbers, Header & Footer
+- Cut the Edges Off Pages
+- Fill In a Form
+- Lock With a Password
+- Open a Locked PDF (Basic)
+- Hide Private Words (Basic)
+
+Verified in Chrome: merge, split (range and one page each), compress, PDF to DOCX, PDF to PNG and
+sign. A DevTools network capture showed only GET requests for local page assets and zero file
+uploads.
+
 ## Deploy to GitHub Pages (ZS Tech account)
 
 1. Create a new repository on GitHub under the ZS Tech account, for example `ziopdf`.

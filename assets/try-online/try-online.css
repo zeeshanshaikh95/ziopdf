@@ -1,0 +1,417 @@
+/* ZioPDF "Try online" tab.
+   Adapted from the extension's workspace.css (same class names, same
+   naive-user look: big buttons, huge drop zone, one colour per group),
+   widened for a normal web page and scoped under .try-app so it never
+   touches the landing page's header, hero or footer. */
+
+/* ---------- page intro ---------- */
+.try-hero {
+  padding: 48px 0 42px;
+  background: var(--wash);
+  border-bottom: 1px solid var(--line);
+}
+.try-hero h1 {
+  max-width: none;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+.try-lead {
+  max-width: 68ch;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 16.5px;
+  line-height: 1.65;
+}
+.try-privacy {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 7px 14px;
+  border: 1px solid #bbf7d0;
+  border-radius: 999px;
+  background: #f0fdf4;
+  color: #166534;
+  font-size: 13.5px;
+  font-weight: 800;
+}
+.try-privacy .icon { width: 16px; height: 16px; }
+.try-promise {
+  max-width: 82ch;
+  margin-top: 14px;
+  color: var(--body);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+/* ---------- app shell ---------- */
+.try-app { padding-top: 30px; padding-bottom: 60px; }
+.try-panel {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+}
+.try-app .ptk-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 4px;
+}
+.try-app .ptk-toolbar .ptk-btn { margin: 0; }
+.try-app .ptk-install-link {
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 750;
+}
+
+/* ---------- How it works (hidden until asked) ---------- */
+.try-app .ptk-how-box {
+  margin: 10px 0 18px;
+  padding: 16px 18px;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  background: #eff6ff;
+}
+.try-app .ptk-how-box h2 {
+  margin: 0 0 6px;
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.try-app .ptk-how-box ol {
+  padding-left: 20px;
+  color: var(--body);
+  font-size: 14px;
+}
+.try-app .ptk-how-box li { margin: 4px 0; }
+.try-app .ptk-how-box p { margin-top: 8px; color: var(--muted); font-size: 13.5px; }
+
+/* ---------- home ---------- */
+.try-app .ptk-home-q {
+  color: var(--ink);
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+.try-app #ptk-search {
+  width: 100%;
+  height: 52px;
+  margin: 10px 0 14px;
+  padding: 0 16px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 16px;
+  outline: none;
+}
+.try-app #ptk-search:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+}
+.try-app .ptk-drop {
+  padding: 28px 18px;
+  border: 3px dashed #94a3b8;
+  border-radius: 14px;
+  background: #fff;
+  color: #475569;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+.try-app .ptk-drop:hover,
+.try-app .ptk-drop.drag {
+  border-color: var(--blue);
+  background: #eff6ff;
+  color: #1e40af;
+}
+.try-app .ptk-home-drop { margin-bottom: 22px; }
+
+.try-app .ptk-group { margin-top: 24px; }
+.try-app .ptk-group h2 {
+  margin: 0 0 10px;
+  padding-left: 10px;
+  border-left: 6px solid var(--group-color, #2563eb);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.try-app .ptk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+.try-app .ptk-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 118px;
+  padding: 14px 12px;
+  border: 2.5px solid var(--group-color, #2563eb);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.try-app .ptk-card:hover {
+  background: #f0f9ff;
+  transform: translateY(-1px);
+}
+.try-app .ptk-card-icon {
+  color: var(--group-color, #2563eb);
+  font-size: 32px;
+  line-height: 1;
+}
+.try-app .ptk-card-label {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+.try-app .ptk-basic-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 11px;
+  font-weight: 800;
+  vertical-align: middle;
+}
+.try-app .ptk-card-ext {
+  border-style: dashed;
+  background: #fcfcfd;
+}
+.try-app .ptk-card-ext .ptk-card-icon { opacity: 0.55; }
+.try-app .ptk-ext-tag {
+  display: block;
+  width: fit-content;
+  margin: 6px auto 0;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- shared big-button UI ---------- */
+.try-app .ptk-btn {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  margin: 10px 0;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 750;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.try-app .ptk-btn-primary { background: var(--green); color: #fff; }
+.try-app .ptk-btn-primary:hover { background: #15803d; }
+.try-app .ptk-btn-ghost {
+  display: inline-block;
+  width: auto;
+  min-height: 48px;
+  background: #e2e8f0;
+  color: #1e293b;
+}
+.try-app .ptk-btn-ghost:hover { background: #cbd5e1; }
+.try-app .ptk-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.try-app .ptk-note {
+  margin: 10px 0;
+  padding: 12px 14px;
+  border: 2px solid #fcd34d;
+  border-radius: 10px;
+  background: #fffbeb;
+  color: #713f12;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.try-app .ptk-error {
+  margin: 12px 0;
+  padding: 14px 16px;
+  border: 2px solid #ef4444;
+  border-radius: 12px;
+  background: #fef2f2;
+  color: #991b1b;
+  font-size: 14.5px;
+}
+.try-app .ptk-progress {
+  margin: 12px 0;
+  padding: 14px 16px;
+  border: 2px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 650;
+}
+.try-app .ptk-progress-bar {
+  height: 14px;
+  margin-top: 8px;
+  border-radius: 8px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+.try-app #ptk-progress-fill { height: 100%; width: 0; background: var(--green); }
+.try-app .ptk-filelist { margin: 12px 0; }
+.try-app .ptk-fileitem {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  padding: 10px 14px;
+  border: 2px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+}
+.try-app .ptk-fileitem .ptk-btn { margin: 0; min-height: 36px; padding: 4px 12px; font-size: 13px; }
+.try-app .ptk-field { margin: 14px 0; }
+.try-app .ptk-field label { display: block; margin-bottom: 6px; color: var(--ink); font-size: 14.5px; font-weight: 750; }
+.try-app .ptk-field input[type="text"],
+.try-app .ptk-field input[type="number"],
+.try-app .ptk-field input[type="password"],
+.try-app .ptk-field select,
+.try-app .ptk-field textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 16px;
+}
+.try-app .ptk-tool-work canvas { max-width: 100%; height: auto; }
+
+/* ---------- tool shell ---------- */
+.try-app #ptk-back { margin: 0 0 10px; }
+.try-app #ptk-tool-title {
+  margin: 4px 0;
+  padding-left: 12px;
+  border-left: 6px solid var(--group-color, #2563eb);
+  color: var(--ink);
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+.try-app .ptk-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+  list-style: none;
+}
+.try-app .ptk-step {
+  flex: 1 1 90px;
+  padding: 10px 6px;
+  border-radius: 10px;
+  background: #e2e8f0;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 750;
+  text-align: center;
+}
+.try-app .ptk-step.active { background: var(--blue); color: #fff; }
+.try-app .ptk-step.done { background: #dcfce7; color: #166534; }
+.try-app .ptk-ext-only #ptk-steps { display: none; }
+
+.try-app .ptk-thumb-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+.try-app .ptk-thumb {
+  padding: 6px;
+  border: 3px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  text-align: center;
+  cursor: pointer;
+}
+.try-app .ptk-thumb.selected { border-color: var(--blue); background: #eff6ff; }
+.try-app .ptk-thumb canvas { display: block; max-width: 140px; height: auto; }
+
+.try-app .ptk-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.try-app .ptk-sign-pad {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  border: 3px solid var(--teal);
+  border-radius: 12px;
+  background: #fff;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.try-app .ptk-done { padding: 26px 10px; text-align: center; }
+.try-app .ptk-done-tick {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-size: 52px;
+}
+.try-app .ptk-done h2 { color: var(--ink); font-size: 30px; }
+.try-app .ptk-done-size { margin: 6px 0; color: var(--muted); font-size: 14px; font-weight: 650; }
+.try-app .ptk-done .ptk-btn { max-width: 420px; margin-right: auto; margin-left: auto; }
+
+/* ---------- extension-only panel + install strip ---------- */
+.try-app .ptk-ext-panel { padding: 6px 0; }
+.try-app .ptk-ext-panel .ptk-btn { max-width: 520px; }
+.try-app .ptk-install-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 24px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #f8fafc;
+}
+.try-app .ptk-install-strip p { color: var(--ink); font-size: 14px; font-weight: 750; }
+.try-app .ptk-install-strip .ptk-btn { margin: 0; }
+.try-app .ptk-ext-only .ptk-install-strip { display: none; }
+
+@media (max-width: 640px) {
+  .try-hero { padding: 34px 0 30px; }
+  .try-app { padding-top: 18px; padding-bottom: 40px; }
+  .try-panel { padding: 14px; border-radius: 12px; }
+  .try-app .ptk-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .try-app .ptk-two-col { grid-template-columns: 1fr; }
+  .try-app .ptk-done-tick { width: 72px; height: 72px; font-size: 42px; }
+  .try-app .ptk-done h2 { font-size: 25px; }
+}
