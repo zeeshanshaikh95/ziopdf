@@ -64,15 +64,12 @@ Then open `http://localhost:8080`.
 The `CNAME` file in this repo already contains `ziopdf.zstech.space`, so GitHub Pages keeps the
 custom domain on every deploy.
 
-## Chrome Web Store link (STORE_URL)
+## Chrome Web Store
 
-The Chrome Web Store listing is **in progress as of 8 December 2026** and is not published yet.
-Every "Add to Chrome — Free" button currently points to `#install`, which shows the manual install
-steps (`chrome://extensions` → Developer mode → Load unpacked).
+The v1.0 listing is live:
+<https://chromewebstore.google.com/detail/ziopdf/dmfddfhbaphlnbfffojpiflnldehfebl>
 
-When the listing is published, replace the `href="#install"` values in `index.html` with the real
-Chrome Web Store URL. There is a `<!-- STORE_URL ... -->` comment next to the main CTA. Do not link
-the extension zip from the landing page.
+Every "Add to Chrome — Free" button links to it. Do not link the extension zip from the landing page.
 
 ## Content notes
 
@@ -83,7 +80,6 @@ the extension zip from the landing page.
   `ziopdf-marquee-tile-1400x560.png` is used as the Open Graph image.
 - **Promo video**: the 60s MP4 is not embedded in this build. It can be added later as a
   `<video controls>` element, but it is 16.9 MB, so it was left out to keep the page fast.
-- **No invented proof**: the listing is not published, so there are no ratings, reviews, user counts
-  or testimonials anywhere on the page.
+- **No invented proof**: no ratings, reviews, user counts or testimonials anywhere on the page.
 - **Competitor figures** in the comparison table come from a Chrome Web Store check on 6 December
   2026 (UK, GBP). Update them if they change.
