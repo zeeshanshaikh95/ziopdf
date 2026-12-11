@@ -1,0 +1,40 @@
+# ZioPDF
+
+> ZioPDF is a free Chrome extension with 27 PDF tools that run 100% offline in your browser. Files are processed on your device and never uploaded.
+
+- Publisher: ZS Tech (https://zstech.space/)
+- Website: https://ziopdf.zstech.space/
+- Chrome Web Store: https://chromewebstore.google.com/detail/ziopdf/dmfddfhbaphlnbfffojpiflnldehfebl
+- Price: free ("Add to Chrome - Free")
+- Platform: Google Chrome extension; a free "Try online" page runs 6 tools in the browser with no upload and no account
+- Last updated: 11 December 2026
+
+## What it is
+
+ZioPDF gives you everyday PDF tools - merge, split, compress, convert, edit and sign - inside a Chrome extension popup, entirely offline. Because everything runs locally, files never leave your device: no upload, no account, no third-party processing.
+
+## Quick answers
+
+**Does ZioPDF upload my PDFs?**
+No. Tools run 100% offline in your browser. Files are processed in memory and discarded.
+
+**Is it free?**
+Yes. The extension is free to add to Chrome, and the Try online page runs 6 tools free in your browser with no account.
+
+**What can I do with it?**
+Merge, split, compress, convert, edit and sign PDFs (27 tools in the extension; 6 tools - join, split, compress, PDF to Word, PDF to pictures and sign - on the Try online page).
+
+**Is my data collected?**
+No. The privacy policy states no collection, no upload, no analytics and no third parties.
+
+## Links
+
+- Website: https://ziopdf.zstech.space/
+- Try online: https://ziopdf.zstech.space/try-online.html
+- Chrome Web Store: https://chromewebstore.google.com/detail/ziopdf/dmfddfhbaphlnbfffojpiflnldehfebl
+- Privacy Policy: https://ziopdf.zstech.space/privacy-policy.html
+- ZS Tech: https://zstech.space/
+
+## Disclaimer
+
+PDF is a trademark of Adobe. ZioPDF is not affiliated with or endorsed by Adobe or Google.
